@@ -4,7 +4,15 @@ Work with your [Tickspace](https://usetick.space) issues, projects, cycles, inbo
 
 ## Set up
 
-In Grok Build's terminal app, you can also add the server alone:
+In the Grok Build desktop app (formerly Cursor), add this to `~/.cursor/mcp.json`:
+
+```json
+{ "mcpServers": { "tickspace": { "url": "https://app.usetick.space/api/mcp" } } }
+```
+
+Then run `agent mcp login tickspace`, or open Customize, then MCPs, and sign in.
+
+In xAI's `grok` terminal tool, you can add the server alone:
 
 ```
 grok mcp add --transport http tickspace https://app.usetick.space/api/mcp
