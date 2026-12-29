@@ -1,0 +1,17 @@
+{
+  "name": "tickspace",
+  "owner": {
+    "name": "Tickspace",
+    "email": "support@usetick.space"
+  },
+  "metadata": {
+    "description": "Tickspace plugins for Claude and Grok Build."
+  },
+  "plugins": [
+    {
+      "name": "tickspace",
+      "source": "./plugins/tickspace",
+      "description": "Work with Tickspace issues, projects and documents."
+    }
+  ]
+}

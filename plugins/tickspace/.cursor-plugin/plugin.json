@@ -1,0 +1,11 @@
+{
+  "name": "tickspace",
+  "version": "1.0.0",
+  "description": "Work with Tickspace issues, projects and documents: find and update issues, plan cycles, write docs, and tie coding work to an issue.",
+  "author": { "name": "Tickspace", "email": "support@usetick.space" },
+  "homepage": "https://docs.usetick.space",
+  "repository": "https://github.com/usetickspace/plugins",
+  "license": "MIT",
+  "keywords": ["tickspace", "issue-tracker", "project-management"],
+  "logo": "assets/logo.svg"
+}

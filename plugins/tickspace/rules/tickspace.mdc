@@ -1,0 +1,6 @@
+---
+description: Tie coding work to Tickspace issues
+alwaysApply: false
+---
+
+When the work is for a Tickspace issue, include its identifier (like ENG-12) in the branch name, commit messages and pull request title.

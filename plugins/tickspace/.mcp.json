@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "tickspace": { "type": "http", "url": "https://app.usetick.space/api/mcp" }
+  }
+}
